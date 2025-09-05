@@ -87,7 +87,7 @@ const Sidebar: React.FC<SidebarProps> = ({ isOpen, onClose }) => {
         <div className="flex items-center justify-center h-16 border-b border-gray-800">
           <div className="flex items-center space-x-2">
             <Scissors className="h-8 w-8 text-blue-500" />
-            <span className="text-xl font-bold text-white">Barbearia</span>
+            <span className="text-xl font-bold text-white">SystMix</span>
           </div>
         </div>
         

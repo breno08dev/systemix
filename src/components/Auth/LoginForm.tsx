@@ -54,21 +54,21 @@ const LoginForm: React.FC = () => {
             <div className="inline-flex items-center justify-center w-16 h-16 bg-blue-900 rounded-full mb-4">
               <Scissors className="h-8 w-8 text-blue-400" />
             </div>
-            <h1 className="text-2xl font-bold text-white">Barbearia</h1>
-            <p className="text-gray-400 mt-2">Sistema de Gestão</p>
+            <h1 className="text-2xl font-bold text-white">SystMix</h1>
+            <p className="text-gray-400 mt-2">Sistema de Gestão para Barbearias</p>
           </div>
 
           <form onSubmit={handleSubmit(onSubmit)} className="space-y-6">
             {/* Campos de e-mail e senha continuam os mesmos */}
             <div>
               <label className="block text-sm font-medium text-gray-300 mb-2">Email</label>
-              <input {...register('email')} type="email" className="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg text-white placeholder-gray-400 focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all" placeholder="seu@email.com"/>
+              <input {...register('email')} type="email" className="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg text-white placeholder-gray-400 focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all" placeholder="nome@email.com"/>
               {errors.email && (<p className="text-red-400 text-sm mt-1">{errors.email.message}</p>)}
             </div>
             <div>
               <label className="block text-sm font-medium text-gray-300 mb-2">Senha</label>
               <div className="relative">
-                <input {...register('password')} type={showPassword ? 'text' : 'password'} className="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg text-white placeholder-gray-400 focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all pr-12" placeholder="••••••••"/>
+                <input {...register('password')} type={showPassword ? 'text' : 'password'} className="w-full px-4 py-3 bg-gray-800 border border-gray-700 rounded-lg text-white placeholder-gray-400 focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-all pr-12" placeholder="*******"/>
                 <button type="button" onClick={() => setShowPassword(!showPassword)} className="absolute right-3 top-1/2 transform -translate-y-1/2 text-gray-400 hover:text-gray-300">
                   {showPassword ? <EyeOff className="h-5 w-5" /> : <Eye className="h-5 w-5" />}
                 </button>
